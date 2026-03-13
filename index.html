@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lassics - Inovação em Tecnologia</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0B0E1E;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: transparent;
+            border-radius: 20px;
+            padding: 60px 40px;
+            max-width: 800px;
+            width: 100%;
+            text-align: center;
+            animation: fadeIn 1s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .logo {
+            max-width: 650px;
+            width: 100%;
+            height: auto;
+            margin-bottom: 40px;
+            border-radius: 10px;
+        }
+
+        .tagline {
+            font-size: 1.8rem;
+            color: #F3F4F8;
+            font-weight: 600;
+            margin-bottom: 30px;
+            line-height: 1.4;
+        }
+
+        .description {
+            font-size: 1.1rem;
+            color: #F3F4F8;
+            opacity: 0.85;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+
+        .construction {
+            display: inline-block;
+            background: rgba(243, 244, 248, 0.1);
+            border: 2px solid #F3F4F8;
+            color: #F3F4F8;
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-top: 20px;
+            box-shadow: 0 10px 25px rgba(243, 244, 248, 0.2);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        .icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            animation: rotate 3s linear infinite;
+        }
+
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 30px;
+            }
+
+            .tagline {
+                font-size: 1.4rem;
+            }
+
+            .description {
+                font-size: 1rem;
+            }
+
+            .construction {
+                font-size: 1rem;
+                padding: 12px 30px;
+            }
+
+            .logo {
+                max-width: 280px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="logo-sem-fundo.png" alt="Lassics Logo" class="logo">
+        
+        <h1 class="tagline">Inovação em Sistemas de Caracterização e Sensoriamento</h1>
+        
+        <p class="description">
+            Desenvolvemos soluções tecnológicas avançadas para Smart Cities, IoT, 
+            Smart Things, Automação e Sensoriamento Inteligente.
+        </p>
+
+        <div class="icon">⚙️</div>
+        
+        <div class="construction">
+            🚧 Site em Construção 🚧
+        </div>
+    </div>
+</body>
+</html>
